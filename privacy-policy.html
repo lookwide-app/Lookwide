@@ -1,29 +1,79 @@
-<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" href="favicon.ico" sizes="48x48"><link rel="icon" type="image/png" sizes="96x96" href="favicon-96.png"><title>Lookwide - Privacy Policy</title>
-<style>body{font-family:Segoe UI,Arial,sans-serif;max-width:760px;margin:40px auto;padding:0 20px;line-height:1.6;color:#1f2937}h1{font-size:28px}h2{font-size:19px;margin-top:28px}</style></head>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lookwide Privacy Policy | Akash Solanki</title>
+<meta name="description" content="How the Lookwide Chrome extension handles your data. Read-only Gmail access, no servers, nothing collected.">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="stylesheet" href="style.css">
+</head>
 <body>
-<h1>Lookwide - Privacy Policy</h1>
-<p>Last updated: 1 December 2026</p>
-<p>Lookwide ("the extension") lets you search several of your own Gmail accounts from one screen. This policy explains what data the extension handles.</p>
-<h2>What the extension accesses</h2>
-<p>After you sign in and give permission, the extension uses the read-only Gmail permission (gmail.readonly) to read your mail, including message headers, text and attachments, only to show your search results. It can not send, delete or change mail.</p>
-<h2>Where your data goes</h2>
-<p>Your mail is read and displayed inside your own browser. The developer does not receive, collect, store or have access to your mail or your Google account data. The extension does not use analytics, advertising or tracking.</p>
-<h2>What is stored on your computer</h2>
-<p>The extension stores in your browser: your settings, the addresses of the Gmail accounts you connected, your Google Client ID, saved and recent searches, and pinned mail references. Short-lived access tokens are kept in browser session memory. You can delete all of this by removing the accounts in the extension or uninstalling it.</p>
-<h2>Sharing</h2>
-<p>We do not sell, share or transfer your data to anyone. The extension talks only to Google's own services (Gmail API and Google sign-in) to do what you ask.</p>
-<h2>Google API Services User Data Policy</h2>
-<p>The use of information received from Google APIs adheres to the Google API Services User Data Policy, including the Limited Use requirements.</p>
-<h2>Your choices</h2>
-<p>You can remove an account inside the extension, revoke access at myaccount.google.com/permissions, or uninstall the extension at any time.</p>
-<h2>Children</h2>
-<p>The extension is not directed at children.</p>
-<h2>Trademarks</h2>
+<header class="site"><div class="wrap">
+  <a class="brand" href="./">Akash Solanki</a>
+  <nav><a href="./">Home</a><a href="lookwide/">Lookwide</a><a href="contact.html">Contact</a></nav>
+</div></header>
+<main class="wrap doc">
+<h1>Lookwide Privacy Policy</h1>
+<p class="meta">Last updated: 5 December 2026</p>
+<p>Lookwide ("the extension") is a Chrome extension made by Akash Solanki ("I", "me"), Vadodara, Gujarat, India. It lets you search several of your own Gmail accounts from one screen. This policy explains what data the extension handles, where it goes, and your choices.</p>
+
+<h3>1. What the extension accesses</h3>
+<p>After you sign in with Google and give permission, Lookwide uses the read-only Gmail permission (<code>https://www.googleapis.com/auth/gmail.readonly</code>). It reads message headers (sender, subject, date), message text, attachment names and attachments, and your Gmail address. It uses this only to show your search results, new-mail alerts and the mail you open. It cannot send, delete or change any mail.</p>
+
+<h3>2. Where your data goes</h3>
+<p>Your mail goes directly between your browser and Google's servers. I do not run a server for this extension. I do not receive, collect, store, sell or have access to your mail or your Google account data. The extension has no analytics, advertising or tracking.</p>
+
+<h3>3. What is stored on your own computer</h3>
+<p>The extension keeps the following inside your browser only (Chrome extension storage):</p>
+<ul>
+  <li>Your settings, the Gmail addresses you connected, and the Google Client ID used to sign in</li>
+  <li>Saved and recent searches, and references to mail you pinned</li>
+  <li>A short log of recent new-mail alerts (sender, subject and time), kept for up to 7 days and up to 200 entries, so you can review them</li>
+  <li>Short-lived Google access tokens, kept in browser session memory and removed when the browser session ends or you remove the account</li>
+</ul>
+<p>None of this is sent to me. Removing an account in the extension, clearing the alert history, or uninstalling the extension deletes it.</p>
+
+<h3>4. Mail to PDF</h3>
+<p>When you choose to save a mail as PDF, the extension opens Gmail's own print page for that mail in a new tab. You then choose "Save as PDF" in Chrome's print window. The file is created on your computer and is not uploaded anywhere.</p>
+
+<h3>5. Sharing and transfer</h3>
+<p>I do not sell, share, rent or transfer your data to anyone. The extension talks only to Google's own services (the Gmail API, Google sign-in and Gmail on the web) to do what you ask.</p>
+
+<h3>6. Google API Services User Data Policy (Limited Use)</h3>
+<p>Lookwide's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. In particular, the extension:</p>
+<ul>
+  <li>uses Gmail data only to provide the user-facing search, alert and read features described above;</li>
+  <li>does not transfer the data to others, except as needed to provide those features, to comply with law, or as part of a merger or sale with your consent;</li>
+  <li>does not use the data for advertising, and does not sell it;</li>
+  <li>does not allow humans to read the data, because I never receive it.</li>
+</ul>
+
+<h3>7. Your choices</h3>
+<ul>
+  <li>Remove an account inside the extension at any time.</li>
+  <li>Revoke Lookwide's access at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+  <li>Uninstall the extension to delete all of its stored data from your browser.</li>
+</ul>
+
+<h3>8. Security</h3>
+<p>Sign-in uses Google's OAuth. I never see your Google password. Access tokens are kept in browser session memory and are sent only to Google.</p>
+
+<h3>9. Children</h3>
+<p>The extension is not directed at children under 13.</p>
+
+<h3>10. Changes to this policy</h3>
+<p>If this policy changes, the new version will be published at this address with a new date. If a change affects how Google user data is used, I will ask for your consent again.</p>
+
+<h3>11. Trademarks</h3>
 <p>Gmail is a trademark of Google LLC. Lookwide is an independent product and is not affiliated with or endorsed by Google.</p>
-<h2>Changes</h2>
-<p>If this policy changes, the new version will be published at this address with a new date.</p>
-<h2>Contact</h2>
-<p>Akash Solanki - <a href="mailto:akashsolanki.inbox@gmail.com">akashsolanki.inbox@gmail.com</a></p>
-<p><a href="index.html">Back to Lookwide</a></p></body></html>
+
+<h3>12. Contact</h3>
+<p>Akash Solanki, Vadodara, Gujarat, India &middot; <a href="mailto:akashsolanki.inbox@gmail.com">akashsolanki.inbox@gmail.com</a></p>
+<p><a href="lookwide/">Back to Lookwide</a></p>
+</main>
+<footer><div class="wrap">
+  &copy; 2026 Akash Solanki &middot; <a href="lookwide/privacy.html">Privacy Policy</a> &middot; <a href="lookwide/terms.html">Terms</a> &middot; <a href="contact.html">Contact</a>
+</div></footer>
+</body>
+</html>
