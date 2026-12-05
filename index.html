@@ -3,8 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#070920">
 <title>Akash Solanki | Simple, privacy-first browser tools</title>
-<meta name="description" content="Akash Solanki is an independent developer in Vadodara, India. Home of Lookwide, a Chrome extension that searches all your Gmail accounts at once.">
+<meta name="description" content="Akash Solanki is an independent developer in Vadodara, India. Home of Lookwide, a Chrome extension that searches all your Gmail accounts at once, and the tools planned next.">
 <link rel="icon" href="favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" sizes="96x96" href="favicon-96.png">
 <meta property="og:title" content="Akash Solanki | Simple, privacy-first browser tools">
@@ -12,11 +13,11 @@
 <meta property="og:image" content="og.png">
 <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="dark">
 <header class="site"><div class="wrap">
   <a class="brand" href="./">Akash Solanki</a>
   <nav aria-label="Main">
-    <a href="./">Home</a><a href="lookwide/">Lookwide</a><a href="contact.html">Contact</a>
+    <a href="#roadmap">Roadmap</a><a href="lookwide/">Lookwide</a><a href="contact.html">Contact</a>
     <a class="cta" href="https://chromewebstore.google.com/detail/nmnnjeoelfgmjncbngifonefjpdfpicn">Add to Chrome</a>
   </nav>
 </div></header>
@@ -24,17 +25,27 @@
 <main>
 <div class="hero"><div class="wrap">
   <div>
-    <h1>One search for every Gmail account you use.</h1>
-    <p class="lead">Lookwide is a Chrome extension that searches all your Gmail accounts at once. It only reads mail, and your mail never leaves your browser.</p>
+    <div class="pill"><i></i>Lookwide is live on the Chrome Web Store</div>
+    <h1>Many inboxes. One search.</h1>
+    <p class="lead">Lookwide searches all your Gmail accounts at once. It only reads mail, and your mail never leaves your browser. More small, private tools are on the way.</p>
     <div class="actions">
       <a class="btn" href="https://chromewebstore.google.com/detail/nmnnjeoelfgmjncbngifonefjpdfpicn">Add Lookwide to Chrome</a>
-      <a class="btn ghost" href="lookwide/">See how it works</a>
+      <a class="btn ghost" href="#roadmap">See what's next</a>
     </div>
-    <p class="fine">Free to use. Made by one developer in Vadodara, India.</p>
+    <p class="fine">Free to use. Built by one developer in Vadodara, India.</p>
   </div>
 
   <div class="demo" aria-label="Interactive demo of Lookwide with sample data">
-    <div class="bar"><i></i><i></i><i></i><b>&nbsp;Lookwide</b></div>
+    <svg class="beams" viewBox="0 0 420 100" role="img" aria-label="Four Gmail accounts feeding one search box">
+      <rect x="6" y="4" width="96" height="26" rx="13" fill="#f26b5b"/><text x="54" y="21" text-anchor="middle">Work</text>
+      <rect x="108" y="4" width="96" height="26" rx="13" fill="#12a594"/><text x="156" y="21" text-anchor="middle">Home</text>
+      <rect x="210" y="4" width="96" height="26" rx="13" fill="#f0aa14"/><text x="258" y="21" text-anchor="middle" style="fill:#2b1c00">Shop</text>
+      <rect x="312" y="4" width="102" height="26" rx="13" fill="#8d6bff"/><text x="363" y="21" text-anchor="middle">Travel</text>
+      <path d="M54 30 C54 70 210 56 210 98" stroke="#f26b5b"/>
+      <path d="M156 30 C156 66 210 60 210 98" stroke="#12a594"/>
+      <path d="M258 30 C258 66 210 60 210 98" stroke="#f0aa14"/>
+      <path d="M363 30 C363 70 210 56 210 98" stroke="#8d6bff"/>
+    </svg>
     <div class="sbox">
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
       <input id="q" type="text" value="" placeholder="Search all accounts" aria-label="Try a search: invoice, order, flight, rent" autocomplete="off" spellcheck="false">
@@ -65,12 +76,11 @@
       </ul>
       <a class="btn" href="lookwide/">Explore Lookwide</a>
     </div>
-    <img class="shot" src="shots/s1.png" alt="Lookwide showing results from several Gmail accounts (sample data)">
+    <div class="shotwrap"><img class="shot" src="shots/s1.png" alt="Lookwide showing results from several Gmail accounts (sample data)"></div>
   </div>
-  <div class="soon"><b>Next tool</b><span>In development. It will be listed here when it is ready.</span></div>
 </div></section>
 
-<section class="alt"><div class="wrap">
+<section class="band2" id="features"><div class="wrap">
   <div class="sec-head"><h2>What you can do with Lookwide</h2><p>Built for people who live in several inboxes and just want to find the mail.</p></div>
   <div class="rows">
     <div class="row"><h3>Search many accounts</h3><p>One search bar, one list, with a coloured tag for each account so you always know where a mail lives.</p></div>
@@ -82,7 +92,51 @@
   </div>
 </div></section>
 
-<section><div class="wrap">
+<section id="roadmap"><div class="wrap">
+  <div class="sec-head"><h2>What's live, what's next</h2><p>A plain look at where Lookwide and my other tools are heading. Now, next and later, with no promised dates.</p></div>
+  <div class="lanes">
+    <div class="lane now">
+      <header><h3>Now</h3><span>Available today</span></header>
+      <div class="item">
+        <div class="glyph"><img src="icon-128.png" alt=""></div>
+        <div><h4>Lookwide<span class="chip live">Live</span></h4><p>Search all your Gmail accounts at once, with alerts, filters, bulk search and PDF.</p></div>
+      </div>
+    </div>
+    <div class="lane">
+      <header><h3>Next</h3><span>Being worked on</span></header>
+      <div class="item">
+        <div class="glyph"><svg viewBox="0 0 24 24"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/><path d="m10 17 5-5-5-5"/><path d="M15 12H3"/></svg></div>
+        <div><h4>One-click sign-in<span class="chip plan">Planned</span></h4><p>Add a Gmail account in one click, with no setup steps. This follows Google's review of Lookwide.</p></div>
+      </div>
+      <div class="item">
+        <div class="glyph"><svg viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M12 11v6"/><path d="m9.5 14.5 2.5 2.5 2.5-2.5"/></svg></div>
+        <div><h4>Lookwide PDF<span class="chip plan">Planned</span></h4><p>Turn a Gmail message into a PDF in one click, right next to the mail.</p></div>
+      </div>
+      <div class="item">
+        <div class="glyph"><svg viewBox="0 0 24 24"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/></svg></div>
+        <div><h4>Quiet hours and per-account sounds<span class="chip plan">Planned</span></h4><p>Pause alerts at set times, and give each account its own sound.</p></div>
+      </div>
+    </div>
+    <div class="lane">
+      <header><h3>Later</h3><span>Early thinking</span></header>
+      <div class="item">
+        <div class="glyph"><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg></div>
+        <div><h4>Optional Pro features<span class="chip idea">Exploring</span></h4><p>Extra features for heavy users, with the price shown clearly before you pay. Lookwide's core search stays free.</p></div>
+      </div>
+      <div class="item">
+        <div class="glyph"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><path d="M17.5 14v7M14 17.5h7"/></svg></div>
+        <div><h4>More small tools<span class="chip idea">Exploring</span></h4><p>New browser tools that do one job well and keep your data on your computer. Each will be listed here when ready.</p></div>
+      </div>
+    </div>
+  </div>
+  <p class="disclaimer">This is a plan, not a promise. Order and timing can change, and anything marked Planned or Exploring is not available yet.</p>
+  <div class="idea-box">
+    <p>Got a problem a small browser tool could solve?<span>Tell me. Good ideas from users shape what gets built next.</span></p>
+    <a class="btn ghost" href="mailto:akashsolanki.inbox@gmail.com?subject=Tool%20idea">Send an idea</a>
+  </div>
+</div></section>
+
+<section class="band2"><div class="wrap">
   <div class="sec-head"><h2>Start in three steps</h2></div>
   <ol class="steps">
     <li><h3>Add it to Chrome</h3><p>Install Lookwide from the Chrome Web Store and pin it to your toolbar.</p></li>
@@ -91,7 +145,7 @@
   </ol>
 </div></section>
 
-<section class="alt"><div class="wrap">
+<section><div class="wrap">
   <div class="sec-head"><h2>How I build tools</h2></div>
   <div class="princ">
     <div><h3>Your data stays with you</h3><p>My tools run inside your browser. I do not run servers that collect or store your personal data, and I never see your mail.</p></div>
@@ -100,7 +154,7 @@
   </div>
 </div></section>
 
-<section><div class="wrap">
+<section class="band2"><div class="wrap">
   <div class="about">
     <h2>About</h2>
     <div>
@@ -111,7 +165,7 @@
   </div>
 </div></section>
 
-<section class="alt"><div class="wrap">
+<section><div class="wrap">
   <div class="sec-head"><h2>Questions</h2></div>
   <div class="faq">
     <details><summary>Does Lookwide read my mail on a server?</summary><p>No. Mail goes directly between your browser and Google. I do not run a server for it, and I cannot see your mail. The <a href="lookwide/privacy.html">Privacy Policy</a> explains this in full.</p></details>
@@ -122,7 +176,7 @@
   </div>
 </div></section>
 
-<div class="band"><div class="wrap">
+<div class="close"><div class="wrap">
   <h2>Stop switching accounts to find one mail.</h2>
   <a class="btn" href="https://chromewebstore.google.com/detail/nmnnjeoelfgmjncbngifonefjpdfpicn">Add Lookwide to Chrome</a>
 </div></div>
@@ -131,7 +185,7 @@
 <footer><div class="wrap">
   <div class="cols">
     <div><b>Akash Solanki</b>Simple, privacy-first tools for the browser. Vadodara, Gujarat, India.</div>
-    <div><b>Tools</b><a href="lookwide/">Lookwide</a><a href="Lookwide-End-User-Guide.pdf">Setup guide (PDF)</a></div>
+    <div><b>Tools</b><a href="lookwide/">Lookwide</a><a href="#roadmap">Roadmap</a><a href="Lookwide-End-User-Guide.pdf">Setup guide (PDF)</a></div>
     <div><b>Legal</b><a href="lookwide/privacy.html">Privacy Policy</a><a href="lookwide/terms.html">Terms of Use</a></div>
     <div><b>Contact</b><a href="contact.html">Contact page</a><a href="mailto:akashsolanki.inbox@gmail.com">akashsolanki.inbox@gmail.com</a></div>
   </div>
@@ -156,15 +210,15 @@
   function render(){
     var w=q.value.trim().toLowerCase(), list=DATA.filter(function(d){return !w||d.k.indexOf(w)>-1||d.f.toLowerCase().indexOf(w)>-1||d.s.toLowerCase().indexOf(w)>-1});
     cnt.textContent=w?(list.length+(list.length===1?' result':' results')):'Latest mail from all accounts';
-    if(!list.length){res.innerHTML='<li class="empty" style="display:block">No mail found. Try another word.</li>';return;}
-    res.innerHTML=list.slice(0,6).map(function(d){return '<li><span class="tag t'+d.a+'">'+d.n+'</span><span class="from">'+hl(d.f,w)+'</span><span class="subj">'+hl(d.s,w)+'</span></li>'}).join('');
+    if(!list.length){res.innerHTML='<li class="empty">No mail found. Try another word.</li>';return;}
+    res.innerHTML=list.slice(0,5).map(function(d){return '<li><span class="tag t'+d.a+'">'+d.n+'</span><span class="from">'+hl(d.f,w)+'</span><span class="subj">'+hl(d.s,w)+'</span></li>'}).join('');
   }
   q.addEventListener('input',render); render();
   var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var touched=false; q.addEventListener('focus',function(){touched=true});
   if(!reduce){
     var word='invoice',i=0;
-    setTimeout(function type(){ if(touched||i>word.length) return; q.value=word.slice(0,i++); render(); setTimeout(type,150); },900);
+    setTimeout(function type(){ if(touched||i>word.length) return; q.value=word.slice(0,i++); render(); setTimeout(type,150); },1900);
   }
 })();
 </script>
