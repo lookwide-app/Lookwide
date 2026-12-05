@@ -1,35 +1,115 @@
-<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Lookwide: Multi-account search for Gmail™ | Chrome extension</title>
-<meta name="description" content="Search all your Gmail™ accounts at once from one screen. Read-only, private, and your mail stays in your own browser. Free Chrome extension.">
-<link rel="icon" href="../favicon.ico" sizes="48x48"><link rel="icon" type="image/png" sizes="48x48" href="../favicon-48.png"><link rel="icon" type="image/png" sizes="96x96" href="../favicon-96.png"><link rel="icon" type="image/png" sizes="192x192" href="../favicon-192.png"><link rel="apple-touch-icon" href="../favicon-192.png">
-<meta property="og:title" content="Lookwide: Multi-account search for Gmail™"><meta property="og:description" content="One search for all your Gmail™ accounts. Read-only and private."><meta property="og:image" content="../og.png"><meta property="og:type" content="website">
-<style>:root{--b:#2563eb;--i:#0f172a;--m:#475569}*{box-sizing:border-box}body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;color:var(--i);line-height:1.6}a{color:var(--b)}header{background:linear-gradient(160deg,#0b1e58,#1e3a8a);color:#fff;padding:56px 20px 72px;text-align:center}header img.l{width:84px;height:84px;border-radius:20px}h1{font-size:44px;margin:14px 0 6px}header p{max-width:680px;margin:8px auto;color:#dbeafe;font-size:18px}.btn{display:inline-block;margin:10px 6px;padding:14px 26px;border-radius:30px;font-weight:700;text-decoration:none}.b1{background:#fff;color:#0f172a}.b2{border:2px solid #93c5fd;color:#fff}main{max-width:1000px;margin:0 auto;padding:0 20px}h2{font-size:28px;margin:56px 0 14px;text-align:center}.shot{margin:-48px auto 0;display:block;width:100%;max-width:960px;border-radius:14px;box-shadow:0 20px 50px rgba(2,6,23,.35)}.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}.c{border:1px solid #e2e8f0;border-radius:14px;padding:18px}.c h3{margin:0 0 6px;font-size:18px}.c p{margin:0;color:var(--m)}.steps li{margin:8px 0}.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}.gal img{width:100%;border-radius:12px;border:1px solid #e2e8f0}details{border:1px solid #e2e8f0;border-radius:12px;padding:12px 16px;margin:10px 0}summary{font-weight:700;cursor:pointer}footer{margin-top:64px;padding:28px 20px;background:#f8fafc;text-align:center;color:var(--m);font-size:14px}</style></head><body>
-<header><div style="text-align:left;max-width:1000px;margin:-30px auto 18px"><a href="../" style="color:#dbeafe;text-decoration:none;font-size:15px">&larr; Akash Solanki</a></div><img class="l" src="../icon-128.png" alt="Lookwide icon"><h1>Lookwide</h1>
-<p>🔎 Search <b>all your Gmail™ accounts at once</b>, from one screen.</p>
-<p>Read-only and private. Your mail stays in your own browser.</p>
-<a class="btn b1" href="https://chromewebstore.google.com/detail/nmnnjeoelfgmjncbngifonefjpdfpicn">Add to Chrome</a><a class="btn b2" href="../Lookwide-End-User-Guide.pdf">Setup guide (PDF)</a></header>
-<main>
-<img class="shot" src="../shots/s1.png" alt="Lookwide searching several Gmail accounts at once (sample data)">
-<h2>What you can do</h2>
-<div class="g">
-<div class="c"><h3>🔍 Search many accounts</h3><p>One search bar, one list of results across every Gmail account you connect, with a coloured tag per account.</p></div>
-<div class="c"><h3>📬 Latest mails</h3><p>Leave the box empty to see the newest mails from all inboxes in one list.</p></div>
-<div class="c"><h3>🔄 Auto-refresh</h3><p>Every 1, 2 or 3 minutes, or press Refresh. New mails appear in a blue bar.</p></div>
-<div class="c"><h3>🎯 Filters and pins</h3><p>Attachment, date, unread/read, sender, single account, spam and trash. Pin the mails you need.</p></div>
-<div class="c"><h3>📑 Bulk search</h3><p>Paste many numbers or keywords, see where each is found, export CSV.</p></div>
-<div class="c"><h3>⚡ Opens in the right account</h3><p>Click a result and the mail opens in the correct Gmail account, reusing your open Gmail tab.</p></div>
-</div>
-<h2>Private and read-only</h2>
-<div class="g"><div class="c"><p>✅ Lookwide can <b>not</b> send, delete or change mail.</p></div><div class="c"><p>✅ Mail is read between your browser and Google. Nothing is sent to our servers.</p></div><div class="c"><p>✅ Settings, searches and pins stay in your browser.</p></div></div>
-<h2>Get started in 3 steps</h2>
-<ol class="steps"><li><a href="https://chromewebstore.google.com/detail/nmnnjeoelfgmjncbngifonefjpdfpicn">Add Lookwide to Chrome</a> and pin it to the toolbar.</li><li>Click the icon, then <b>Start guided setup</b>. A small window guides you through a free, one-time Google Client ID setup (about 10 minutes, no credit card).</li><li>Connect your Gmail accounts and search.</li></ol>
-<div class="gal"><img src="../shots/s4.png" alt="One-time setup card" loading="lazy"><img src="../shots/s5.png" alt="Guided setup window next to Google Cloud" loading="lazy"><img src="../shots/s2.png" alt="Bulk search" loading="lazy"><img src="../shots/s3.png" alt="Filters and display options" loading="lazy"></div>
-<h2>FAQ</h2>
-<details><summary>Does Lookwide read my mail on a server?</summary><p>No. Mail goes directly between your browser and Google. See the <a href="privacy.html">Privacy Policy</a>.</p></details>
-<details><summary>Why does Google show "unverified app"?</summary><p>You create your own Client ID in testing mode, so it is your own app. Click Advanced, then "Go to Lookwide (unsafe)".</p></details>
-<details><summary>Why do I need to reconnect sometimes?</summary><p>Google asks testing-mode apps to sign in again about every 7 days. Click Reconnect.</p></details>
-<details><summary>Is it free?</summary><p>Yes, the current version is free.</p></details>
-</main>
-<footer><p><a href="../">Home</a> · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms</a> · <a href="../Lookwide-End-User-Guide.pdf">User Guide (PDF)</a> · Support: <a href="mailto:akashsolanki.inbox@gmail.com">akashsolanki.inbox@gmail.com</a></p>
-<p>Gmail is a trademark of Google LLC. Lookwide is an independent product and is not affiliated with or endorsed by Google.</p></footer></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lookwide: Multi-account search for Gmail&trade; | Chrome extension</title>
+<meta name="description" content="Search all your Gmail&trade; accounts at once from one screen. Read-only, private, and your mail stays in your own browser. Free Chrome extension.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="../favicon.ico" sizes="48x48"><link rel="icon" type="image/png" sizes="96x96" href="../favicon-96.png"><link rel="apple-touch-icon" href="../favicon-192.png">
+<meta property="og:title" content="Lookwide: Multi-account search for Gmail&trade;"><meta property="og:description" content="One search for all your Gmail&trade; accounts. Read-only and private."><meta property="og:image" content="../og.png"><meta property="og:type" content="website">
+<link rel="stylesheet" href="../style.css">
+<style>
+.lw-hero{padding:64px 0 76px;border-bottom:2px solid var(--ink)}
+.lw-hero .wrap{display:grid;grid-template-columns:1fr 1.2fr;gap:56px;align-items:center}
+.lw-hero img.ico{width:76px;height:76px;border-radius:18px;border:2px solid var(--ink);box-shadow:4px 4px 0 var(--ink);margin-bottom:22px}
+.lw-hero h1{font-size:62px;font-weight:900;letter-spacing:-.045em}
+.lw-hero p.lead{font-size:19px;margin:18px 0 28px;max-width:26em}
+.lw-hero .actions{display:flex;flex-wrap:wrap;gap:16px}
+.back{display:inline-block;margin-bottom:22px;font-weight:700;font-size:15px;color:var(--text);text-decoration:none}
+.back:hover{color:var(--ink);text-decoration:underline}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:#fff;border:2px solid var(--ink);border-radius:16px;padding:20px;box-shadow:var(--hard)}
+.card h3{font-size:20px;font-weight:900;margin-bottom:6px}
+.card p{margin:0;font-size:15.5px}
+.card:nth-child(4n+1){box-shadow:4px 4px 0 var(--coral),4px 4px 0 2px var(--ink)}
+.gal{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:36px}
+.gal img{width:100%;border:2px solid var(--ink);border-radius:12px;box-shadow:4px 4px 0 var(--ink)}
+@media(max-width:960px){.lw-hero .wrap,.cards,.gal{grid-template-columns:1fr}.lw-hero h1{font-size:46px}}
+@media(max-width:560px){.lw-hero{padding:40px 0 52px}.lw-hero h1{font-size:38px}}
+</style>
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <a class="brand" href="../">Akash Solanki</a>
+  <nav aria-label="Main">
+    <a href="../">Home</a><a href="../lookwide/">Lookwide</a><a href="../contact.html">Contact</a>
+    <a class="cta" href="https://chromewebstore.google.com/detail/nmnnjeoelfgmjncbngifonefjpdfpicn">Add to Chrome</a>
+  </nav>
+</div></header>
+
+<div class="lw-hero c-coral"><div class="wrap">
+  <div>
+    <a class="back" href="../">&larr; Akash Solanki</a><br>
+    <img class="ico" src="../icon-128.png" alt="Lookwide icon">
+    <h1>Lookwide</h1>
+    <p class="lead">Search <b>all your Gmail&trade; accounts at once</b>, from one screen. Read-only and private. Your mail stays in your own browser.</p>
+    <div class="actions">
+      <a class="btn" href="https://chromewebstore.google.com/detail/nmnnjeoelfgmjncbngifonefjpdfpicn">Add to Chrome</a>
+      <a class="btn ghost" href="../Lookwide-End-User-Guide.pdf">Setup guide (PDF)</a>
+    </div>
+  </div>
+  <img class="shot" src="../shots/s1.png" alt="Lookwide searching several Gmail accounts at once (sample data)">
+</div></div>
+
+<section class="c-violet">
+<div class="wrap">
+  <div class="sec-head"><h2>What you can do</h2><p>Everything works from one search box.</p></div>
+  <div class="cards">
+    <div class="card"><h3>Search many accounts</h3><p>One search bar, one list of results across every Gmail account you connect, with a coloured tag per account.</p></div>
+    <div class="card"><h3>Latest mails</h3><p>Leave the box empty to see the newest mails from all inboxes in one list.</p></div>
+    <div class="card"><h3>Auto-refresh</h3><p>Every 1, 2 or 3 minutes, or press Refresh. New mails appear in a highlighted bar.</p></div>
+    <div class="card"><h3>Filters and pins</h3><p>Attachment, date, unread or read, sender, single account, spam and trash. Pin the mails you need.</p></div>
+    <div class="card"><h3>Bulk search</h3><p>Paste many numbers or keywords, see where each is found, and export a CSV.</p></div>
+    <div class="card"><h3>Opens in the right account</h3><p>Click a result and the mail opens in the correct Gmail account, reusing your open Gmail tab.</p></div>
+  </div>
+</div></section>
+
+<section class="c-teal">
+<div class="wrap">
+  <div class="sec-head"><h2>Private and read-only</h2></div>
+  <div class="cards">
+    <div class="card"><h3>Cannot change mail</h3><p>Lookwide cannot send, delete or change any mail.</p></div>
+    <div class="card"><h3>No servers</h3><p>Mail goes between your browser and Google. Nothing is sent to my servers.</p></div>
+    <div class="card"><h3>Stays on your computer</h3><p>Settings, searches and pins are stored in your browser only.</p></div>
+  </div>
+</div></section>
+
+<section class="c-amber">
+<div class="wrap">
+  <div class="sec-head"><h2>Start in three steps</h2></div>
+  <ol class="steps">
+    <li><h3>Add it</h3><p><a href="https://chromewebstore.google.com/detail/nmnnjeoelfgmjncbngifonefjpdfpicn">Add Lookwide to Chrome</a> and pin it to the toolbar.</p></li>
+    <li><h3>Set up</h3><p>Click the icon, then <b>Start guided setup</b>. A small window walks you through a free, one-time Google Client ID setup (about 10 minutes, no credit card).</p></li>
+    <li><h3>Search</h3><p>Connect your Gmail accounts and type in the box.</p></li>
+  </ol>
+  <div class="gal">
+    <img src="../shots/s4.png" alt="One-time setup card" loading="lazy">
+    <img src="../shots/s5.png" alt="Guided setup window next to Google Cloud" loading="lazy">
+    <img src="../shots/s2.png" alt="Bulk search" loading="lazy">
+    <img src="../shots/s3.png" alt="Filters and display options" loading="lazy">
+  </div>
+</div></section>
+
+<section class="c-coral">
+<div class="wrap">
+  <div class="sec-head"><h2>Questions</h2></div>
+  <div class="faq">
+    <details><summary>Does Lookwide read my mail on a server?</summary><p>No. Mail goes directly between your browser and Google. See the <a href="privacy.html">Privacy Policy</a>.</p></details>
+    <details><summary>Why does Google show "unverified app"?</summary><p>You create your own Client ID in testing mode, so it is your own app. Click Advanced, then "Go to Lookwide (unsafe)".</p></details>
+    <details><summary>Why do I need to reconnect sometimes?</summary><p>Google asks testing-mode apps to sign in again about every 7 days. Click Reconnect.</p></details>
+    <details><summary>Is it free?</summary><p>Yes, the current version is free.</p></details>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <div class="cols">
+    <div><b>Akash Solanki</b>Simple, privacy-first tools for the browser. Vadodara, Gujarat, India.</div>
+    <div><b>Tools</b><a href="../lookwide/">Lookwide</a><a href="../Lookwide-End-User-Guide.pdf">Setup guide (PDF)</a></div>
+    <div><b>Legal</b><a href="../lookwide/privacy.html">Privacy Policy</a><a href="../lookwide/terms.html">Terms of Use</a></div>
+    <div><b>Contact</b><a href="../contact.html">Contact page</a><a href="mailto:akashsolanki.inbox@gmail.com">akashsolanki.inbox@gmail.com</a></div>
+  </div>
+  <div class="legal">&copy; 2026 Akash Solanki. Gmail and Google are trademarks of Google LLC. Lookwide is an independent product and is not affiliated with or endorsed by Google.</div>
+</div></footer>
+</body>
+</html>
