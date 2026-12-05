@@ -3,48 +3,170 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Akash Solanki: simple browser tools</title>
-<meta name="description" content="Akash Solanki is an independent developer in Vadodara, India, building simple, privacy-first browser tools. Home of Lookwide.">
+<title>Akash Solanki | Simple, privacy-first browser tools</title>
+<meta name="description" content="Akash Solanki is an independent developer in Vadodara, India. Home of Lookwide, a Chrome extension that searches all your Gmail accounts at once.">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="96x96" href="favicon-96.png">
+<meta property="og:title" content="Akash Solanki | Simple, privacy-first browser tools">
+<meta property="og:description" content="Home of Lookwide: search all your Gmail accounts at once. Read-only, and your mail stays in your browser.">
+<meta property="og:image" content="og.png">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="site"><div class="wrap">
   <a class="brand" href="./">Akash Solanki</a>
-  <nav><a href="./">Home</a><a href="lookwide/">Lookwide</a><a href="contact.html">Contact</a></nav>
+  <nav aria-label="Main">
+    <a href="./">Home</a><a href="lookwide/">Lookwide</a><a href="contact.html">Contact</a>
+    <a class="cta" href="https://chromewebstore.google.com/detail/nmnnjeoelfgmjncbngifonefjpdfpicn">Add to Chrome</a>
+  </nav>
 </div></header>
 
-<main class="wrap">
-  <div class="hero">
-    <h1>Simple, privacy-first tools for the browser.</h1>
-    <p class="lead">I'm Akash Solanki, an independent developer from Vadodara, India. I build small, focused tools that save time and keep your data on your own computer.</p>
-    <a class="btn" href="lookwide/">See Lookwide</a>
-    <a class="btn ghost" href="contact.html">Get in touch</a>
+<main>
+<div class="hero"><div class="wrap">
+  <div>
+    <h1>One search for every Gmail account you use.</h1>
+    <p class="lead">Lookwide is a Chrome extension that searches all your Gmail accounts at once. It only reads mail, and your mail never leaves your browser.</p>
+    <div class="actions">
+      <a class="btn" href="https://chromewebstore.google.com/detail/nmnnjeoelfgmjncbngifonefjpdfpicn">Add Lookwide to Chrome</a>
+      <a class="btn ghost" href="lookwide/">See how it works</a>
+    </div>
+    <p class="fine">Free to use. Made by one developer in Vadodara, India.</p>
   </div>
 
-  <section>
-    <h2>Tools</h2>
-    <div class="card">
-      <img src="icon-128.png" alt="Lookwide icon">
-      <div>
-        <h3><a href="lookwide/">Lookwide</a></h3>
-        <p>Search all your Gmail accounts at once from one search box. Read-only, and your mail stays in your own browser.</p>
-      </div>
+  <div class="demo" aria-label="Interactive demo of Lookwide with sample data">
+    <div class="bar"><i></i><i></i><i></i><b>&nbsp;Lookwide</b></div>
+    <div class="sbox">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="q" type="text" value="" placeholder="Search all accounts" aria-label="Try a search: invoice, order, flight, rent" autocomplete="off" spellcheck="false">
     </div>
-    <p class="note" style="margin-top:16px">More tools are on the way. This page will list each one as it is released.</p>
-  </section>
+    <div class="meta"><span id="count">&nbsp;</span><span>4 accounts</span></div>
+    <ul id="res" aria-live="polite"></ul>
+    <div class="note">Sample data. Try typing: invoice, order, flight or rent.</div>
+  </div>
+</div></div>
 
-  <section>
-    <h2>How I build</h2>
-    <div class="grid">
-      <div class="box"><h3>Your data stays yours</h3><p>My tools run inside your browser. I do not run servers that collect or store your personal data.</p></div>
-      <div class="box"><h3>Only what is needed</h3><p>Each tool asks only for the permissions it truly needs, and explains why.</p></div>
-      <div class="box"><h3>Real support</h3><p>You can write to me directly. I read every message.</p></div>
+<div class="trust"><div class="wrap">
+  <div><b>Read-only</b><span>Cannot send, delete or change a single mail.</span></div>
+  <div><b>No servers</b><span>Mail goes between your browser and Google, nothing else.</span></div>
+  <div><b>No tracking</b><span>No analytics, no ads, no data sold.</span></div>
+  <div><b>Your control</b><span>Remove an account or revoke access any time.</span></div>
+</div></div>
+
+<section id="lookwide"><div class="wrap">
+  <div class="product">
+    <div>
+      <div class="pico"><img src="icon-128.png" alt="Lookwide icon"><h3>Lookwide</h3></div>
+      <p>If you run more than one Gmail account, you know the routine: open an inbox, search, switch account, search again. Lookwide puts all of them behind one search bar and one list of results, each mail tagged with its account.</p>
+      <ul>
+        <li>Search a name, number, subject or sender across every account</li>
+        <li>See the newest mail from all inboxes in one list</li>
+        <li>Click a result to open it in the right Gmail account</li>
+        <li>Paste many numbers at once and export where each was found</li>
+      </ul>
+      <a class="btn" href="lookwide/">Explore Lookwide</a>
     </div>
-  </section>
+    <img class="shot" src="shots/s1.png" alt="Lookwide showing results from several Gmail accounts (sample data)">
+  </div>
+  <div class="soon"><b>Next tool</b><span>In development. It will be listed here when it is ready.</span></div>
+</div></section>
+
+<section class="alt"><div class="wrap">
+  <div class="sec-head"><h2>What you can do with Lookwide</h2><p>Built for people who live in several inboxes and just want to find the mail.</p></div>
+  <div class="rows">
+    <div class="row"><h3>Search many accounts</h3><p>One search bar, one list, with a coloured tag for each account so you always know where a mail lives.</p></div>
+    <div class="row"><h3>Latest mails</h3><p>Leave the box empty to see the newest mail from every inbox together, refreshed every 1, 2 or 3 minutes.</p></div>
+    <div class="row"><h3>New-mail alerts</h3><p>A small sound and a quiet popup when mail arrives, with a history you can review. Mute any account you do not need.</p></div>
+    <div class="row"><h3>Filters and pins</h3><p>Filter by attachment, date, read or unread, sender, spam or trash. Pin the mails you need to come back to.</p></div>
+    <div class="row"><h3>Bulk search</h3><p>Paste a list of numbers or keywords, see which accounts match each one, and export the result as CSV.</p></div>
+    <div class="row"><h3>Save a mail as PDF</h3><p>Opens Gmail's own print page for that mail. Choose "Save as PDF" and the file is made on your computer.</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="sec-head"><h2>Start in three steps</h2></div>
+  <ol class="steps">
+    <li><h3>Add it to Chrome</h3><p>Install Lookwide from the Chrome Web Store and pin it to your toolbar.</p></li>
+    <li><h3>Connect your accounts</h3><p>Sign in with Google for each Gmail account. A guided setup window walks you through it.</p></li>
+    <li><h3>Search</h3><p>Type in the box. Results from every account appear together, newest first.</p></li>
+  </ol>
+</div></section>
+
+<section class="alt"><div class="wrap">
+  <div class="sec-head"><h2>How I build tools</h2></div>
+  <div class="princ">
+    <div><h3>Your data stays with you</h3><p>My tools run inside your browser. I do not run servers that collect or store your personal data, and I never see your mail.</p></div>
+    <div><h3>Only the permissions needed</h3><p>Each tool asks for the least access it needs to work, and says plainly why. Lookwide uses read-only Gmail access.</p></div>
+    <div><h3>You can reach me</h3><p>There is one person behind these tools. Write to me with a problem or an idea and I will read it.</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="about">
+    <h2>About</h2>
+    <div>
+      <p>I'm Akash Solanki, an independent developer from Vadodara, Gujarat. I build small tools for problems I run into myself, and I publish them once they are simple enough to explain in a sentence.</p>
+      <p>Lookwide started as a way to search many Gmail accounts without switching between them. It is the first tool on this site, and more will follow.</p>
+      <p><a href="contact.html">Contact me</a></p>
+    </div>
+  </div>
+</div></section>
+
+<section class="alt"><div class="wrap">
+  <div class="sec-head"><h2>Questions</h2></div>
+  <div class="faq">
+    <details><summary>Does Lookwide read my mail on a server?</summary><p>No. Mail goes directly between your browser and Google. I do not run a server for it, and I cannot see your mail. The <a href="lookwide/privacy.html">Privacy Policy</a> explains this in full.</p></details>
+    <details><summary>Can Lookwide send or delete my mail?</summary><p>No. It uses Google's read-only Gmail permission, so it can only read mail.</p></details>
+    <details><summary>What does Lookwide store on my computer?</summary><p>Your settings, the Gmail addresses you connected, saved searches, pinned mail references and a short alert history. All of it stays in your browser, and removing an account or the extension deletes it.</p></details>
+    <details><summary>Is it free?</summary><p>The current version is free. If paid features are added later, the price and what is included will be shown clearly before you pay.</p></details>
+    <details><summary>Who do I contact for help?</summary><p>Write to <a href="mailto:akashsolanki.inbox@gmail.com">akashsolanki.inbox@gmail.com</a>. I usually reply within a few working days.</p></details>
+  </div>
+</div></section>
+
+<div class="band"><div class="wrap">
+  <h2>Stop switching accounts to find one mail.</h2>
+  <a class="btn" href="https://chromewebstore.google.com/detail/nmnnjeoelfgmjncbngifonefjpdfpicn">Add Lookwide to Chrome</a>
+</div></div>
 </main>
 
 <footer><div class="wrap">
-  &copy; 2026 Akash Solanki &middot; <a href="lookwide/privacy.html">Privacy Policy</a> &middot; <a href="lookwide/terms.html">Terms</a> &middot; <a href="contact.html">Contact</a>
+  <div class="cols">
+    <div><b>Akash Solanki</b>Simple, privacy-first tools for the browser. Vadodara, Gujarat, India.</div>
+    <div><b>Tools</b><a href="lookwide/">Lookwide</a><a href="Lookwide-End-User-Guide.pdf">Setup guide (PDF)</a></div>
+    <div><b>Legal</b><a href="lookwide/privacy.html">Privacy Policy</a><a href="lookwide/terms.html">Terms of Use</a></div>
+    <div><b>Contact</b><a href="contact.html">Contact page</a><a href="mailto:akashsolanki.inbox@gmail.com">akashsolanki.inbox@gmail.com</a></div>
+  </div>
+  <div class="legal">&copy; 2026 Akash Solanki. Gmail and Google are trademarks of Google LLC. Lookwide is an independent product and is not affiliated with or endorsed by Google.</div>
 </div></footer>
+
+<script>
+(function(){
+  var DATA=[
+    {a:1,n:"Work",f:"Meera Traders",s:"Invoice 4821 for November supplies",k:"invoice 4821 november supplies"},
+    {a:2,n:"Home",f:"Fresh Basket",s:"Order #7733 is out for delivery",k:"order 7733 delivery"},
+    {a:3,n:"Shop",f:"Ravi Packaging",s:"Invoice 1190: payment received",k:"invoice 1190 payment received"},
+    {a:4,n:"Travel",f:"SkyLine Air",s:"Your flight to Delhi, boarding pass",k:"flight delhi boarding pass"},
+    {a:1,n:"Work",f:"Neha Shah",s:"Re: Order confirmation for the new batch",k:"order confirmation batch"},
+    {a:2,n:"Home",f:"Shree Residency",s:"Rent receipt for December",k:"rent receipt december"},
+    {a:3,n:"Shop",f:"Kiran Logistics",s:"Order #5120 dispatched from Surat",k:"order 5120 dispatched surat"},
+    {a:4,n:"Travel",f:"Hotel Lakeview",s:"Booking confirmed: flight transfer included",k:"booking confirmed flight transfer"}
+  ];
+  var q=document.getElementById('q'),res=document.getElementById('res'),cnt=document.getElementById('count');
+  function esc(t){return t.replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+  function hl(t,w){ if(!w) return esc(t); var i=t.toLowerCase().indexOf(w); if(i<0) return esc(t); return esc(t.slice(0,i))+'<mark>'+esc(t.slice(i,i+w.length))+'</mark>'+esc(t.slice(i+w.length)); }
+  function render(){
+    var w=q.value.trim().toLowerCase(), list=DATA.filter(function(d){return !w||d.k.indexOf(w)>-1||d.f.toLowerCase().indexOf(w)>-1||d.s.toLowerCase().indexOf(w)>-1});
+    cnt.textContent=w?(list.length+(list.length===1?' result':' results')):'Latest mail from all accounts';
+    if(!list.length){res.innerHTML='<li class="empty" style="display:block">No mail found. Try another word.</li>';return;}
+    res.innerHTML=list.slice(0,6).map(function(d){return '<li><span class="tag t'+d.a+'">'+d.n+'</span><span class="from">'+hl(d.f,w)+'</span><span class="subj">'+hl(d.s,w)+'</span></li>'}).join('');
+  }
+  q.addEventListener('input',render); render();
+  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var touched=false; q.addEventListener('focus',function(){touched=true});
+  if(!reduce){
+    var word='invoice',i=0;
+    setTimeout(function type(){ if(touched||i>word.length) return; q.value=word.slice(0,i++); render(); setTimeout(type,150); },900);
+  }
+})();
+</script>
 </body>
 </html>
